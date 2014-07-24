@@ -1,3 +1,8 @@
+# Spotian
+
+![Preview of spotian in action](http://adolphsson.se/media/3382/spotifyintegration_preview.png)
+Trillian main window to the right and Spotify with the (optional) notification overlay to the left.
+
 # How to use the plug-in
 
 <ol>
