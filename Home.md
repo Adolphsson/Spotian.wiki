@@ -1,4 +1,4 @@
-# Spotian
+# ![Spotian logo](http://adolphsson.se/media/2995/spotian.png) Spotian
 
 A small Trillian plug-in to show currently played Spotify song in Trillian's status field.
 
